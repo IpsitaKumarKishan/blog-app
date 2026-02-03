@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="w-screen h-screen flex items-center justify-center bg-gray-800 text-white">
+    <div class="flex flex-col items-center gap-3">
+        <form action="/user/register" method="post" class="w-80 h-full">
+        <label for="input-group-1" class="block mt-3 mb-2.5 text-sm font-medium text-heading">Your Email</label>
+        <div class="relative">
+            <input type="text" 
+                class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-xl focus:ring-brand focus:border-brand shadow-xs placeholder:text-body"
+                placeholder="name@gmail.com" name="email">
+        </div>
+        <label for="website-admin" class="block mt-3 mb-2.5 text-sm font-medium text-heading">Username</label>
+        <div class="flex shadow-xs rounded-base">
+            <input type="text"
+                class="rounded-none rounded-e-base block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-xl focus:ring-brand focus:border-brand placeholder:text-body"
+                placeholder="elonmusk" name="username">
+        </div>
+
+        <label for="website" class="block mt-3 mb-2.5 text-sm font-medium text-heading">Password</label>
+        <div class="flex shadow-xs rounded-base">
+            <input type="text" 
+                class="rounded-none rounded-e-base block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-xl focus:ring-brand focus:border-brand placeholder:text-body"
+                placeholder="password" name="password">
+        </div>
+        <label for="website" class="block mt-3 mb-2.5 text-sm font-medium text-heading">Date of birth</label>
+        <div class="flex shadow-xs rounded-base">
+            <input type="date" 
+                class="rounded-none rounded-e-base block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-xl focus:ring-brand focus:border-brand placeholder:text-body"
+                name="dob">
+        </div>
+        <button class="p-2 mt-6 w-80 bg-blue-400 rounded-xl cursor-pointer">Submit</button>
+    </form>
+    <p>Already have an account ? <a class="text-blue-500 underline hover:no-underline" href="/user/login">click here</a></p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+
+</html>

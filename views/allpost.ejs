@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="w-screen h-screen bg-gray-800 text-white p-2">
+    <div class="flex items-center justify-between px-6 mt-5">
+        <h3 class="text-zinc-400 text-3xl">All Posts</h3>
+        <%if(!user){%>
+        <div class="flex gap-5">
+            <a class="p-3 bg-zinc-400 rounded-xl" href="/user/login">sign in</a>
+            <a class="p-3 bg-red-400 rounded-xl" href="/user/register">sign up</a>
+        </div>
+        <%}else{%>
+            <div>
+                <a class="p-3 bg-zinc-400 rounded-xl" href="/user/profile">Profile</a>
+            </div>
+        <%}%>
+    </div>
+    <div class="posts mt-10 ml-6 ">
+        <div class="postcontainer mt-5 flex flex-wrap gap-3">
+            <% post.reverse().forEach(function(post){%>
+                <div class="post w-[45%]  p-2 bg-zinc-700 rounded-md border-[1px] border-zinc-800">
+                <h4 class="text-blue-400 mb-2">@<%= post.user.username %></h4>
+                <p class="text-sm tracking-tight"><%= post.content %></p>
+                <div class="flex items-center gap-4 mt-1">
+                    <a class="text-blue-500" href="">Like</a>
+                <%if(user.username == post.user.username){%>
+                <div class="btns flex gap-4">
+                    <a class="text-white-600" href="/user/edit/<%= post._id %>">edit</a>
+                    <a class="text-red-600" href="/user/delete/<%= post._id %>">delete</a>
+                </div>
+                <%}%>
+                </div>
+            </div>
+            <% }) %>    
+        </div>
+    </div>
+</body>
+</html>
