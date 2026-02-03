@@ -50,15 +50,15 @@ Create a .env file in the root directory and add your credentials:
 
 # Run the application:
 **From the root directory**
-   npm run dev
+- **npx nodemon app.js**
 
 
 # Project Structure:
-├── client/          # Frontend React files
-├── server/          # Backend Node/Express files
-├── models/          # Database schemas
-├── routes/          # API endpoints
-└── public/          # Static assets
+- **├── client/          # Frontend React files**
+- **├── server/          # Backend Node/Express files**
+- **├── models/          # Database schemas**
+- **├── routes/          # API endpoints**
+- **└── public/          # Static assets**
 
 # Contributions are welcome!
 
